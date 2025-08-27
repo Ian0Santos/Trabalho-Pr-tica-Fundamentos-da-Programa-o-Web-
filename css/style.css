@@ -1,0 +1,103 @@
+/*LIMPAR FORMATAÇÕES*/
+*{
+ margin: 0;
+padding: 0;
+
+}
+
+/*FORMATAÇÕES GENÉRICAS*/
+body{
+    font-size: 16px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #2F3146;
+}
+
+h1{
+    color: #FFFFFF;
+    font-size: 40px;
+}
+
+h2{
+    color: #627CF0;
+    text-align: justify;
+}
+
+h3{
+    color: #FFFFFF;
+    background: #2F3146;
+    padding: 5px;
+}
+
+h5{
+    color: #FFFFFF;
+    font-size: 10px;
+    text-align: center;
+}
+/*HEADER*/
+#header{
+background-color: #627CF0;
+padding: 15px;
+text-align: center;
+}
+
+#logo, #menu{
+    padding: 10px;
+}
+
+#header a:link, #header a:visited{
+    color: #FFFFFF;
+    padding: 8px 12px;
+}
+
+#header a:hover{
+    color: #627CF0;
+    background: #FFFFFF;
+    text-decoration: none;
+}
+
+/*CONTENT*/
+#content{
+width: 920px;
+margin: 0 auto;
+padding: 15px;
+
+}
+
+#textos{
+    width: 660px;
+    float: left;
+}
+
+
+/*Caixa principal*/
+.caixaprincipal{
+padding: 20px;
+margin-bottom: 20px;
+background: #FFFFFF;
+text-align: justify;
+
+}
+
+/*Caixa para destaque*/
+.sobrecontato{
+    background-color: #FFFFFF;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+/*FORMATAÇÃO LINKS*/
+a{
+text-decoration: none;
+
+}
+
+a:link, a:visited{
+    color:#F0D36E;
+}
+
+a:hover{
+    text-decoration: underline;
+
+}
+
+
